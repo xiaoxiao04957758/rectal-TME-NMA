@@ -1,0 +1,51 @@
+===== PSRF收敛诊断 (各应<1.05) =====
+Potential scale reduction factors:
+
+       Point est. Upper C.I.
+d.L.O           1          1
+d.L.R           1          1
+d.L.Ta          1          1
+sd.d            1          1
+
+
+===== 相对效应 (logit OR尺度) =====
+
+Results on the Log Odds Ratio scale
+
+Iterations = 20010:70000
+Thinning interval = 10 
+Number of chains = 3 
+Sample size per chain = 5000 
+
+1. Empirical mean and standard deviation for each variable,
+   plus standard error of the mean:
+
+          Mean     SD Naive SE Time-series SE
+d.L.O  -0.8459 0.4049 0.003306       0.004385
+d.L.R  -0.2951 0.3862 0.003153       0.004249
+d.L.Ta  0.2335 0.6752 0.005513       0.010001
+sd.d    0.3989 0.3087 0.002521       0.005504
+
+2. Quantiles for each variable:
+
+           2.5%     25%     50%     75%   97.5%
+d.L.O  -1.75094 -1.0647 -0.8160 -0.5940 -0.1273
+d.L.R  -0.96899 -0.5374 -0.3215 -0.0956  0.5894
+d.L.Ta -1.04764 -0.2038  0.2226  0.6596  1.5875
+sd.d    0.01888  0.1586  0.3254  0.5688  1.1867
+
+-- Model fit (residual deviance):
+
+    Dbar       pD      DIC 
+17.41262 14.05690 31.46952 
+
+18 data points, ratio 0.9674, I^2 = 2%
+
+
+===== 秩概率 (-1 = CRM越低越好) =====
+Rank probability; preferred direction = -1
+        [,1]      [,2]      [,3]      [,4]
+L  0.0032000 0.1216667 0.5772000 0.2979333
+O  0.8111333 0.1590667 0.0254000 0.0044000
+R  0.1228667 0.5686000 0.2199333 0.0886000
+Ta 0.0628000 0.1506667 0.1774667 0.6090667

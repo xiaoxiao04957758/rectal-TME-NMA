@@ -1,0 +1,51 @@
+===== PSRF =====
+Potential scale reduction factors:
+
+       Point est. Upper C.I.
+d.L.O           1          1
+d.L.R           1          1
+d.L.Ta          1          1
+sd.d            1          1
+
+
+===== 相对效应 =====
+
+Results on the Log Odds Ratio scale
+
+Iterations = 20010:70000
+Thinning interval = 10 
+Number of chains = 3 
+Sample size per chain = 5000 
+
+1. Empirical mean and standard deviation for each variable,
+   plus standard error of the mean:
+
+           Mean     SD Naive SE Time-series SE
+d.L.O  -0.39120 0.6165 0.005033       0.005075
+d.L.R  -0.67265 0.6160 0.005029       0.005324
+d.L.Ta  0.02546 1.1993 0.009792       0.011354
+sd.d    0.78428 0.6075 0.004960       0.009691
+
+2. Quantiles for each variable:
+
+           2.5%     25%      50%     75%  97.5%
+d.L.O  -1.78079 -0.6502 -0.36109 -0.1057 0.8772
+d.L.R  -2.06912 -0.9621 -0.63909 -0.3514 0.5409
+d.L.Ta -2.35158 -0.6507  0.01784  0.6778 2.5715
+sd.d    0.03725  0.3245  0.61999  1.1030 2.3212
+
+-- Model fit (residual deviance):
+
+    Dbar       pD      DIC 
+19.58620 14.01747 33.60368 
+
+16 data points, ratio 1.224, I^2 = 23%
+
+
+===== 秩概率 =====
+Rank probability; preferred direction = -1
+         [,1]      [,2]      [,3]       [,4]
+L  0.01353333 0.1252000 0.4931333 0.36813333
+O  0.23046667 0.4219333 0.2451333 0.10246667
+R  0.53546667 0.2954667 0.1198000 0.04926667
+Ta 0.22053333 0.1574000 0.1419333 0.48013333
